@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Szybkie przekierowanie</title>
+
+<meta name="description" content="Szybkie przekierowanie do wybranej strony.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+
+<style>
+  .wrap { opacity: 0; }
+  body.ready .wrap { opacity: 1; transition: opacity .2s ease; }
+</style>
+
+<link rel="stylesheet" href="../../css/go.css">
+</head>
+<body>
+<div class="wrap">
+  <main class="box" aria-label="Szybkie przekierowanie">
+    <div class="head">
+      <div class="badge" aria-hidden="true">
+        <span class="badge-dot"></span>
+      </div>
+
+      <div>
+        <div class="title" id="goTitle">Nie można otworzyć tej strony</div>
+        <div class="subtitle" id="goSubtitle">To przejście nie jest już dostępne</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <section class="notice" aria-label="Informacja o przekierowaniu">
+        <p class="notice-text" id="goText">
+          Podany adres jest nieprawidłowy lub strona została usunięta.
+        </p>
+
+        <div class="target" id="goTarget">—</div>
+
+        <div class="actions">
+          <a class="btn clickable" id="goNowBtn" href="../../" draggable="false">Przejdź teraz</a>
+          <a class="btn clickable" id="goBackBtn" href="../../" draggable="false">Powróć do panelu</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../../js/go-profiles.js"></script>
+<script src="../../js/go.js"></script>
+</body>
+</html>
